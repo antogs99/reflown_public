@@ -28,7 +28,7 @@ If you own the full version, the game does not start the advertising software wh
 
 ## 4. Analytics (Google Analytics for Firebase)
 
-We use Google Analytics for Firebase to understand how the game is played and to improve it. It may collect events such as screens viewed, features used and purchase outcomes, a random app-instance identifier, device identifiers, app version, device model, operating system version, language and approximate region. We do not send it your name, email address or contacts.
+We use Google Analytics for Firebase to understand how the game is played and to improve it. It may collect events such as screens viewed, features used and purchase outcomes, your in-app purchases (which item, its price and currency, but no payment details), a random app-instance identifier, device identifiers, app version, device model, operating system version, language and approximate region. We do not send it your name, email address or contacts.
 
 ## 5. Your Choices and How to Withdraw Consent
 
